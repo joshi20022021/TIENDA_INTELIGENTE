@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "adminId": 1,
+    "adminEmail": "admin@tienda.com",
+    "action": "LOGIN",
+    "entity": "USER",
+    "entityId": 1,
+    "description": "Inicio de sesión de administrador.",
+    "createdAt": "2026-07-31T21:54:25.087Z"
+  },
+  {
+    "id": 2,
+    "adminId": 1,
+    "adminEmail": "admin@tienda.com",
+    "action": "LOGIN",
+    "entity": "USER",
+    "entityId": 1,
+    "description": "Inicio de sesión de administrador.",
+    "createdAt": "2026-07-31T21:55:13.933Z"
+  },
+  {
+    "id": 3,
+    "adminId": 1,
+    "adminEmail": "admin@tienda.com",
+    "action": "LOGIN",
+    "entity": "USER",
+    "entityId": 1,
+    "description": "Inicio de sesión de administrador.",
+    "createdAt": "2026-07-31T21:55:40.560Z"
+  },
+  {
+    "id": 4,
+    "adminId": 1,
+    "adminEmail": "admin@tienda.com",
+    "action": "UPDATE_ORDER_STATUS",
+    "entity": "ORDER",
+    "entityId": 1,
+    "description": "Se canceló el pedido #1.",
+    "createdAt": "2026-07-31T21:55:51.480Z"
+  }
+]

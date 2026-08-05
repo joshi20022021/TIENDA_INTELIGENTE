@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Computadoras",
+    "description": "Laptops y equipos de escritorio para trabajo, estudio, programación y gaming.",
+    "image": "https://placehold.co/400x300?text=Computadoras",
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "Accesorios",
+    "description": "Mouse, teclados, monitores y almacenamiento para complementar tu equipo.",
+    "image": "https://placehold.co/400x300?text=Accesorios",
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "Fotografía",
+    "description": "Cámaras, lentes y trípodes para fotografía y creación de contenido.",
+    "image": "https://placehold.co/400x300?text=Fotografia",
+    "active": true
+  },
+  {
+    "id": 4,
+    "name": "Audio",
+    "description": "Audífonos, parlantes y micrófonos para música, streaming y podcast.",
+    "image": "https://placehold.co/400x300?text=Audio",
+    "active": true
+  },
+  {
+    "id": 5,
+    "name": "Hogar",
+    "description": "Electrodomésticos e iluminación para el hogar.",
+    "image": "https://placehold.co/400x300?text=Hogar",
+    "active": true
+  },
+  {
+    "id": 6,
+    "name": "Deportes",
+    "description": "Equipo de fitness y ciclismo para entrenar en casa o al aire libre.",
+    "image": "https://placehold.co/400x300?text=Deportes",
+    "active": true
+  },
+  {
+    "id": 7,
+    "name": "Videojuegos",
+    "description": "Consolas y accesorios gaming.",
+    "image": "https://placehold.co/400x300?text=Videojuegos",
+    "active": true
+  },
+  {
+    "id": 8,
+    "name": "Instrumentos musicales",
+    "description": "Guitarras y teclados musicales para principiantes y aficionados.",
+    "image": "https://placehold.co/400x300?text=Instrumentos",
+    "active": true
+  },
+  {
+    "id": 9,
+    "name": "Teléfonos",
+    "description": "Smartphones de distintas gamas y marcas.",
+    "image": "https://placehold.co/400x300?text=Telefonos",
+    "active": true
+  },
+  {
+    "id": 10,
+    "name": "Oficina",
+    "description": "Sillas y escritorios ergonómicos para mejorar tu espacio de trabajo.",
+    "image": "https://placehold.co/400x300?text=Oficina",
+    "active": true
+  }
+]

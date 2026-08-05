@@ -1,0 +1,1189 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Dell Inspiron 15",
+    "description": "Laptop versátil ideal para trabajo de oficina y estudio. Cuenta con procesador Intel Core i5, 8GB de RAM y almacenamiento SSD para un rendimiento fluido en tareas cotidianas.",
+    "shortDescription": "Laptop confiable para trabajo y estudio",
+    "price": 6500,
+    "category": "Computadoras",
+    "subcategory": "Laptops",
+    "brand": "Dell",
+    "image": "https://placehold.co/600x400?text=Dell+Inspiron+15",
+    "stock": 12,
+    "rating": 4.3,
+    "tags": [
+      "trabajo",
+      "oficina",
+      "portátil",
+      "estudiante"
+    ],
+    "specifications": {
+      "processor": "Intel Core i5",
+      "ram": "8 GB",
+      "storage": "512 GB SSD"
+    },
+    "relatedProducts": [
+      3,
+      6,
+      2
+    ],
+    "complementaryCategories": [
+      "Mouse",
+      "Monitores"
+    ],
+    "featured": true,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 2,
+    "name": "Laptop ASUS ROG Strix G16",
+    "description": "Laptop gamer de alto rendimiento con procesador Intel Core i7, tarjeta gráfica dedicada NVIDIA RTX y pantalla de alta tasa de refresco, ideal para gaming y edición de video.",
+    "shortDescription": "Laptop gamer de alto rendimiento",
+    "price": 12000,
+    "category": "Computadoras",
+    "subcategory": "Laptops",
+    "brand": "ASUS",
+    "image": "https://placehold.co/600x400?text=ASUS+ROG+Strix",
+    "stock": 6,
+    "rating": 4.7,
+    "tags": [
+      "gaming",
+      "edición de video",
+      "programación",
+      "alto rendimiento"
+    ],
+    "specifications": {
+      "processor": "Intel Core i7",
+      "ram": "16 GB",
+      "storage": "1 TB SSD",
+      "graphics": "NVIDIA RTX 4060"
+    },
+    "relatedProducts": [
+      4,
+      5,
+      1
+    ],
+    "complementaryCategories": [
+      "Mouse",
+      "Audífonos",
+      "Monitores"
+    ],
+    "featured": true,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 3,
+    "name": "Laptop HP Pavilion x360",
+    "description": "Laptop convertible 2 en 1 con pantalla táctil, ideal para estudiantes. Ligera, con buena duración de batería y procesador Intel Core i3.",
+    "shortDescription": "Laptop convertible para estudiantes",
+    "price": 5800,
+    "category": "Computadoras",
+    "subcategory": "Laptops",
+    "brand": "HP",
+    "image": "https://placehold.co/600x400?text=HP+Pavilion+x360",
+    "stock": 9,
+    "rating": 4.1,
+    "tags": [
+      "estudiante",
+      "portátil",
+      "económica"
+    ],
+    "specifications": {
+      "processor": "Intel Core i3",
+      "ram": "8 GB",
+      "storage": "256 GB SSD"
+    },
+    "relatedProducts": [
+      1,
+      6,
+      4
+    ],
+    "complementaryCategories": [
+      "Mouse",
+      "Mochilas"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 4,
+    "name": "MacBook Air M2",
+    "description": "Laptop ultraligera de Apple con chip M2, pantalla Liquid Retina y hasta 18 horas de batería. Excelente para edición de video, diseño y programación.",
+    "shortDescription": "Laptop ultraligera con chip Apple M2",
+    "price": 11500,
+    "category": "Computadoras",
+    "subcategory": "Laptops",
+    "brand": "Apple",
+    "image": "https://placehold.co/600x400?text=MacBook+Air+M2",
+    "stock": 5,
+    "rating": 4.8,
+    "tags": [
+      "edición",
+      "diseño",
+      "programación",
+      "portátil"
+    ],
+    "specifications": {
+      "processor": "Apple M2",
+      "ram": "8 GB",
+      "storage": "256 GB SSD"
+    },
+    "relatedProducts": [
+      2,
+      1,
+      5
+    ],
+    "complementaryCategories": [
+      "Mouse",
+      "Monitores"
+    ],
+    "featured": true,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 5,
+    "name": "PC de Escritorio Gamer XTREME",
+    "description": "Computadora de escritorio armada para gaming y edición de video, con procesador AMD Ryzen 7, tarjeta gráfica dedicada y 16GB de RAM.",
+    "shortDescription": "PC de escritorio para gaming y edición",
+    "price": 9800,
+    "category": "Computadoras",
+    "subcategory": "Escritorio",
+    "brand": "XTREME",
+    "image": "https://placehold.co/600x400?text=PC+Gamer+XTREME",
+    "stock": 4,
+    "rating": 4.6,
+    "tags": [
+      "gaming",
+      "edición de video",
+      "alto rendimiento"
+    ],
+    "specifications": {
+      "processor": "AMD Ryzen 7",
+      "ram": "16 GB",
+      "storage": "1 TB SSD",
+      "graphics": "NVIDIA RTX 4070"
+    },
+    "relatedProducts": [
+      2,
+      4,
+      6
+    ],
+    "complementaryCategories": [
+      "Monitores",
+      "Teclados",
+      "Mouse"
+    ],
+    "featured": true,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 6,
+    "name": "Mini PC Intel NUC",
+    "description": "Computadora de escritorio compacta ideal para oficina, ahorra espacio y es silenciosa. Suficiente potencia para tareas administrativas.",
+    "shortDescription": "Mini PC compacta para oficina",
+    "price": 4200,
+    "category": "Computadoras",
+    "subcategory": "Escritorio",
+    "brand": "Intel",
+    "image": "https://placehold.co/600x400?text=Mini+PC+NUC",
+    "stock": 10,
+    "rating": 4,
+    "tags": [
+      "oficina",
+      "compacta",
+      "económica"
+    ],
+    "specifications": {
+      "processor": "Intel Core i5",
+      "ram": "8 GB",
+      "storage": "256 GB SSD"
+    },
+    "relatedProducts": [
+      1,
+      3,
+      5
+    ],
+    "complementaryCategories": [
+      "Monitores",
+      "Teclados"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 7,
+    "name": "Mouse Logitech MX Master 3",
+    "description": "Mouse ergonómico inalámbrico de alta precisión, ideal para programadores y profesionales de oficina que buscan comodidad durante largas jornadas.",
+    "shortDescription": "Mouse ergonómico inalámbrico de precisión",
+    "price": 450,
+    "category": "Accesorios",
+    "subcategory": "Mouse",
+    "brand": "Logitech",
+    "image": "https://placehold.co/600x400?text=Logitech+MX+Master+3",
+    "stock": 25,
+    "rating": 4.7,
+    "tags": [
+      "oficina",
+      "programación",
+      "ergonómico"
+    ],
+    "specifications": {
+      "connectivity": "Bluetooth / USB",
+      "battery": "70 días"
+    },
+    "relatedProducts": [
+      8,
+      10,
+      9
+    ],
+    "complementaryCategories": [
+      "Teclados",
+      "Laptops"
+    ],
+    "featured": true,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 8,
+    "name": "Mouse Gamer Razer DeathAdder",
+    "description": "Mouse gamer de alta precisión con sensor óptico y diseño ergonómico para sesiones largas de juego.",
+    "shortDescription": "Mouse gamer de alta precisión",
+    "price": 380,
+    "category": "Accesorios",
+    "subcategory": "Mouse",
+    "brand": "Razer",
+    "image": "https://placehold.co/600x400?text=Razer+DeathAdder",
+    "stock": 18,
+    "rating": 4.5,
+    "tags": [
+      "gaming",
+      "precisión"
+    ],
+    "specifications": {
+      "sensor": "30000 DPI",
+      "connectivity": "USB"
+    },
+    "relatedProducts": [
+      9,
+      7,
+      12
+    ],
+    "complementaryCategories": [
+      "Teclados",
+      "Monitores"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 9,
+    "name": "Teclado Mecánico Redragon K552",
+    "description": "Teclado mecánico retroiluminado con switches táctiles, resistente y con excelente respuesta para gaming.",
+    "shortDescription": "Teclado mecánico retroiluminado para gaming",
+    "price": 350,
+    "category": "Accesorios",
+    "subcategory": "Teclados",
+    "brand": "Redragon",
+    "image": "https://placehold.co/600x400?text=Redragon+K552",
+    "stock": 20,
+    "rating": 4.4,
+    "tags": [
+      "gaming",
+      "mecánico",
+      "retroiluminado"
+    ],
+    "specifications": {
+      "switchType": "Outemu Blue",
+      "backlight": "RGB"
+    },
+    "relatedProducts": [
+      8,
+      7,
+      11
+    ],
+    "complementaryCategories": [
+      "Mouse",
+      "Monitores"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 10,
+    "name": "Teclado Logitech K380",
+    "description": "Teclado compacto multidispositivo, ideal para espacios de oficina reducidos y trabajo remoto.",
+    "shortDescription": "Teclado compacto multidispositivo",
+    "price": 280,
+    "category": "Accesorios",
+    "subcategory": "Teclados",
+    "brand": "Logitech",
+    "image": "https://placehold.co/600x400?text=Logitech+K380",
+    "stock": 22,
+    "rating": 4.3,
+    "tags": [
+      "oficina",
+      "compacto",
+      "portátil"
+    ],
+    "specifications": {
+      "connectivity": "Bluetooth"
+    },
+    "relatedProducts": [
+      7,
+      9,
+      6
+    ],
+    "complementaryCategories": [
+      "Mouse",
+      "Laptops"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 11,
+    "name": "Monitor LG UltraWide 29\"",
+    "description": "Monitor ultrapanorámico ideal para programadores y editores, ofrece más espacio de trabajo y colores precisos.",
+    "shortDescription": "Monitor ultrapanorámico para productividad",
+    "price": 2200,
+    "category": "Accesorios",
+    "subcategory": "Monitores",
+    "brand": "LG",
+    "image": "https://placehold.co/600x400?text=LG+UltraWide+29",
+    "stock": 8,
+    "rating": 4.6,
+    "tags": [
+      "programación",
+      "edición",
+      "oficina",
+      "productividad"
+    ],
+    "specifications": {
+      "resolution": "2560x1080",
+      "size": "29 pulgadas",
+      "panel": "IPS"
+    },
+    "relatedProducts": [
+      12,
+      7,
+      9
+    ],
+    "complementaryCategories": [
+      "Teclados",
+      "Mouse"
+    ],
+    "featured": true,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 12,
+    "name": "Monitor Samsung Curvo 27\"",
+    "description": "Monitor curvo con alta tasa de refresco, ideal para gaming y entretenimiento inmersivo.",
+    "shortDescription": "Monitor curvo para gaming",
+    "price": 1800,
+    "category": "Accesorios",
+    "subcategory": "Monitores",
+    "brand": "Samsung",
+    "image": "https://placehold.co/600x400?text=Samsung+Curvo+27",
+    "stock": 11,
+    "rating": 4.5,
+    "tags": [
+      "gaming",
+      "entretenimiento",
+      "curvo"
+    ],
+    "specifications": {
+      "resolution": "1920x1080",
+      "size": "27 pulgadas",
+      "refreshRate": "144Hz"
+    },
+    "relatedProducts": [
+      11,
+      8,
+      9
+    ],
+    "complementaryCategories": [
+      "Mouse",
+      "Teclados"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 13,
+    "name": "Disco SSD Kingston 1TB",
+    "description": "Disco de estado sólido de 1TB, mejora drásticamente la velocidad de arranque y carga de aplicaciones.",
+    "shortDescription": "Disco SSD de alta velocidad 1TB",
+    "price": 650,
+    "category": "Accesorios",
+    "subcategory": "Almacenamiento",
+    "brand": "Kingston",
+    "image": "https://placehold.co/600x400?text=Kingston+SSD+1TB",
+    "stock": 30,
+    "rating": 4.6,
+    "tags": [
+      "almacenamiento",
+      "velocidad",
+      "programación"
+    ],
+    "specifications": {
+      "capacity": "1 TB",
+      "interface": "SATA III"
+    },
+    "relatedProducts": [
+      1,
+      3,
+      6
+    ],
+    "complementaryCategories": [
+      "Laptops",
+      "Escritorio"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 14,
+    "name": "Cámara Canon EOS R50",
+    "description": "Cámara mirrorless compacta con excelente calidad de video 4K, perfecta para creadores de contenido y YouTube.",
+    "shortDescription": "Cámara mirrorless para creadores de contenido",
+    "price": 8500,
+    "category": "Fotografía",
+    "subcategory": "Cámaras",
+    "brand": "Canon",
+    "image": "https://placehold.co/600x400?text=Canon+EOS+R50",
+    "stock": 7,
+    "rating": 4.7,
+    "tags": [
+      "YouTube",
+      "video",
+      "fotografía",
+      "contenido"
+    ],
+    "specifications": {
+      "resolution": "24.2 MP",
+      "video": "4K 30fps",
+      "sensor": "APS-C"
+    },
+    "relatedProducts": [
+      15,
+      16,
+      17
+    ],
+    "complementaryCategories": [
+      "Trípodes",
+      "Micrófonos"
+    ],
+    "featured": true,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 15,
+    "name": "Cámara Sony ZV-E10",
+    "description": "Cámara diseñada especialmente para vlogging, con pantalla giratoria y excelente autoenfoque para grabación de video.",
+    "shortDescription": "Cámara para vlogging y YouTube",
+    "price": 7800,
+    "category": "Fotografía",
+    "subcategory": "Cámaras",
+    "brand": "Sony",
+    "image": "https://placehold.co/600x400?text=Sony+ZV-E10",
+    "stock": 9,
+    "rating": 4.6,
+    "tags": [
+      "YouTube",
+      "vlog",
+      "video",
+      "contenido"
+    ],
+    "specifications": {
+      "resolution": "24.2 MP",
+      "video": "4K 30fps",
+      "sensor": "APS-C"
+    },
+    "relatedProducts": [
+      14,
+      16,
+      17
+    ],
+    "complementaryCategories": [
+      "Trípodes",
+      "Micrófonos"
+    ],
+    "featured": true,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 16,
+    "name": "Lente Canon 50mm f/1.8",
+    "description": "Lente de apertura amplia ideal para retratos y fotografía con fondo desenfocado (bokeh).",
+    "shortDescription": "Lente para retratos con bokeh",
+    "price": 950,
+    "category": "Fotografía",
+    "subcategory": "Lentes",
+    "brand": "Canon",
+    "image": "https://placehold.co/600x400?text=Canon+50mm+f1.8",
+    "stock": 14,
+    "rating": 4.8,
+    "tags": [
+      "retrato",
+      "fotografía",
+      "bokeh"
+    ],
+    "specifications": {
+      "focalLength": "50mm",
+      "aperture": "f/1.8"
+    },
+    "relatedProducts": [
+      14,
+      15,
+      17
+    ],
+    "complementaryCategories": [
+      "Cámaras",
+      "Trípodes"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 17,
+    "name": "Trípode Manfrotto Compact",
+    "description": "Trípode ligero y estable, ideal para grabación de video y fotografía profesional en exteriores.",
+    "shortDescription": "Trípode ligero para video y foto",
+    "price": 550,
+    "category": "Fotografía",
+    "subcategory": "Trípodes",
+    "brand": "Manfrotto",
+    "image": "https://placehold.co/600x400?text=Manfrotto+Tripod",
+    "stock": 16,
+    "rating": 4.4,
+    "tags": [
+      "video",
+      "estabilidad",
+      "fotografía"
+    ],
+    "specifications": {
+      "maxHeight": "150 cm",
+      "material": "Aluminio"
+    },
+    "relatedProducts": [
+      14,
+      15,
+      21
+    ],
+    "complementaryCategories": [
+      "Cámaras",
+      "Micrófonos"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 18,
+    "name": "Audífonos Sony WH-1000XM5",
+    "description": "Audífonos inalámbricos con cancelación de ruido líder en la industria, ideales para música y viajes.",
+    "shortDescription": "Audífonos con cancelación de ruido premium",
+    "price": 2800,
+    "category": "Audio",
+    "subcategory": "Audífonos",
+    "brand": "Sony",
+    "image": "https://placehold.co/600x400?text=Sony+WH-1000XM5",
+    "stock": 10,
+    "rating": 4.9,
+    "tags": [
+      "música",
+      "cancelación de ruido",
+      "premium"
+    ],
+    "specifications": {
+      "battery": "30 horas",
+      "connectivity": "Bluetooth 5.2"
+    },
+    "relatedProducts": [
+      19,
+      20,
+      21
+    ],
+    "complementaryCategories": [
+      "Parlantes",
+      "Teléfonos"
+    ],
+    "featured": true,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 19,
+    "name": "Audífonos Gamer HyperX Cloud",
+    "description": "Audífonos gamer con sonido envolvente y micrófono desmontable, cómodos para sesiones largas.",
+    "shortDescription": "Audífonos gamer con micrófono",
+    "price": 650,
+    "category": "Audio",
+    "subcategory": "Audífonos",
+    "brand": "HyperX",
+    "image": "https://placehold.co/600x400?text=HyperX+Cloud",
+    "stock": 20,
+    "rating": 4.5,
+    "tags": [
+      "gaming",
+      "micrófono",
+      "cómodo"
+    ],
+    "specifications": {
+      "connectivity": "3.5mm / USB",
+      "microphone": "Desmontable"
+    },
+    "relatedProducts": [
+      18,
+      8,
+      9
+    ],
+    "complementaryCategories": [
+      "Consolas",
+      "Teclados"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 20,
+    "name": "Parlante JBL Flip 6",
+    "description": "Parlante portátil resistente al agua con sonido potente, perfecto para exteriores y reuniones.",
+    "shortDescription": "Parlante portátil resistente al agua",
+    "price": 750,
+    "category": "Audio",
+    "subcategory": "Parlantes",
+    "brand": "JBL",
+    "image": "https://placehold.co/600x400?text=JBL+Flip+6",
+    "stock": 17,
+    "rating": 4.6,
+    "tags": [
+      "música",
+      "portátil",
+      "resistente al agua"
+    ],
+    "specifications": {
+      "battery": "12 horas",
+      "waterproof": "IP67"
+    },
+    "relatedProducts": [
+      18,
+      19,
+      21
+    ],
+    "complementaryCategories": [
+      "Audífonos",
+      "Teléfonos"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 21,
+    "name": "Micrófono Blue Yeti USB",
+    "description": "Micrófono de condensador USB con calidad de estudio, ideal para YouTube, podcast y streaming.",
+    "shortDescription": "Micrófono USB de calidad de estudio",
+    "price": 1200,
+    "category": "Audio",
+    "subcategory": "Micrófonos",
+    "brand": "Blue",
+    "image": "https://placehold.co/600x400?text=Blue+Yeti",
+    "stock": 12,
+    "rating": 4.8,
+    "tags": [
+      "YouTube",
+      "podcast",
+      "streaming",
+      "contenido"
+    ],
+    "specifications": {
+      "connectivity": "USB",
+      "pattern": "Cardioide/Omnidireccional"
+    },
+    "relatedProducts": [
+      14,
+      15,
+      17
+    ],
+    "complementaryCategories": [
+      "Cámaras",
+      "Trípodes"
+    ],
+    "featured": true,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 22,
+    "name": "Licuadora Oster Clásica",
+    "description": "Licuadora de uso diario con múltiples velocidades, ideal para preparar batidos y comidas rápidas.",
+    "shortDescription": "Licuadora de uso diario",
+    "price": 380,
+    "category": "Hogar",
+    "subcategory": "Electrodomésticos",
+    "brand": "Oster",
+    "image": "https://placehold.co/600x400?text=Oster+Licuadora",
+    "stock": 15,
+    "rating": 4.2,
+    "tags": [
+      "cocina",
+      "hogar"
+    ],
+    "specifications": {
+      "power": "600W",
+      "capacity": "1.5 L"
+    },
+    "relatedProducts": [
+      23,
+      24
+    ],
+    "complementaryCategories": [
+      "Electrodomésticos"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 23,
+    "name": "Aspiradora Robot Xiaomi",
+    "description": "Robot aspiradora con navegación inteligente, ideal para mantener el hogar limpio automáticamente.",
+    "shortDescription": "Robot aspiradora inteligente",
+    "price": 2200,
+    "category": "Hogar",
+    "subcategory": "Electrodomésticos",
+    "brand": "Xiaomi",
+    "image": "https://placehold.co/600x400?text=Xiaomi+Robot+Vacuum",
+    "stock": 8,
+    "rating": 4.5,
+    "tags": [
+      "limpieza",
+      "hogar inteligente",
+      "automático"
+    ],
+    "specifications": {
+      "battery": "5200 mAh",
+      "navigation": "LDS Laser"
+    },
+    "relatedProducts": [
+      22,
+      24
+    ],
+    "complementaryCategories": [
+      "Electrodomésticos"
+    ],
+    "featured": true,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 24,
+    "name": "Lámpara LED de Escritorio",
+    "description": "Lámpara LED regulable con varios niveles de brillo y temperatura de color, ideal para estudio y oficina.",
+    "shortDescription": "Lámpara LED regulable para escritorio",
+    "price": 220,
+    "category": "Hogar",
+    "subcategory": "Iluminación",
+    "brand": "Xiaomi",
+    "image": "https://placehold.co/600x400?text=Lampara+LED",
+    "stock": 25,
+    "rating": 4.3,
+    "tags": [
+      "oficina",
+      "estudio",
+      "iluminación"
+    ],
+    "specifications": {
+      "power": "10W",
+      "modes": "5 niveles de brillo"
+    },
+    "relatedProducts": [
+      34,
+      35,
+      6
+    ],
+    "complementaryCategories": [
+      "Sillas",
+      "Escritorios"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 25,
+    "name": "Bicicleta Estática Fitness Pro",
+    "description": "Bicicleta estática para entrenamiento cardiovascular en casa, con resistencia ajustable y monitor de datos.",
+    "shortDescription": "Bicicleta estática para ejercicio en casa",
+    "price": 3200,
+    "category": "Deportes",
+    "subcategory": "Fitness",
+    "brand": "FitnessPro",
+    "image": "https://placehold.co/600x400?text=Bicicleta+Estatica",
+    "stock": 6,
+    "rating": 4.4,
+    "tags": [
+      "ejercicio",
+      "gimnasio en casa",
+      "cardio"
+    ],
+    "specifications": {
+      "resistanceLevels": "8",
+      "maxWeight": "120 kg"
+    },
+    "relatedProducts": [
+      26,
+      27
+    ],
+    "complementaryCategories": [
+      "Fitness"
+    ],
+    "featured": true,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 26,
+    "name": "Set de Pesas Ajustables 20kg",
+    "description": "Set de mancuernas ajustables ideal para entrenamiento de fuerza en casa, con discos intercambiables.",
+    "shortDescription": "Set de pesas ajustables para casa",
+    "price": 1100,
+    "category": "Deportes",
+    "subcategory": "Fitness",
+    "brand": "FitnessPro",
+    "image": "https://placehold.co/600x400?text=Pesas+Ajustables",
+    "stock": 14,
+    "rating": 4.5,
+    "tags": [
+      "ejercicio",
+      "gimnasio en casa",
+      "fuerza"
+    ],
+    "specifications": {
+      "weightRange": "2.5 kg - 20 kg"
+    },
+    "relatedProducts": [
+      25,
+      27
+    ],
+    "complementaryCategories": [
+      "Fitness"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 27,
+    "name": "Bicicleta de Montaña Aro 29",
+    "description": "Bicicleta de montaña resistente con cuadro de aluminio, ideal para rutas exigentes y ejercicio al aire libre.",
+    "shortDescription": "Bicicleta de montaña para exteriores",
+    "price": 4500,
+    "category": "Deportes",
+    "subcategory": "Ciclismo",
+    "brand": "TrailX",
+    "image": "https://placehold.co/600x400?text=Bicicleta+Montana",
+    "stock": 5,
+    "rating": 4.6,
+    "tags": [
+      "ciclismo",
+      "ejercicio",
+      "exteriores"
+    ],
+    "specifications": {
+      "frame": "Aluminio",
+      "gears": "21 velocidades"
+    },
+    "relatedProducts": [
+      25,
+      26
+    ],
+    "complementaryCategories": [
+      "Accesorios de ciclismo"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 28,
+    "name": "Consola PlayStation 5",
+    "description": "Consola de videojuegos de última generación con gráficos de alta definición y tiempos de carga ultrarrápidos.",
+    "shortDescription": "Consola de videojuegos de última generación",
+    "price": 6800,
+    "category": "Videojuegos",
+    "subcategory": "Consolas",
+    "brand": "Sony",
+    "image": "https://placehold.co/600x400?text=PlayStation+5",
+    "stock": 7,
+    "rating": 4.9,
+    "tags": [
+      "gaming",
+      "entretenimiento",
+      "consola"
+    ],
+    "specifications": {
+      "storage": "825 GB SSD",
+      "resolution": "4K"
+    },
+    "relatedProducts": [
+      29,
+      19,
+      12
+    ],
+    "complementaryCategories": [
+      "Accesorios gaming",
+      "Audífonos",
+      "Monitores"
+    ],
+    "featured": true,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 29,
+    "name": "Control DualSense PS5",
+    "description": "Control inalámbrico con retroalimentación háptica y gatillos adaptativos para PlayStation 5.",
+    "shortDescription": "Control inalámbrico para PS5",
+    "price": 480,
+    "category": "Videojuegos",
+    "subcategory": "Accesorios gaming",
+    "brand": "Sony",
+    "image": "https://placehold.co/600x400?text=DualSense+PS5",
+    "stock": 20,
+    "rating": 4.7,
+    "tags": [
+      "gaming",
+      "consola",
+      "accesorio"
+    ],
+    "specifications": {
+      "connectivity": "Bluetooth / USB-C"
+    },
+    "relatedProducts": [
+      28,
+      19
+    ],
+    "complementaryCategories": [
+      "Consolas"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 30,
+    "name": "Guitarra Acústica Yamaha F310",
+    "description": "Guitarra acústica de calidad profesional, ideal para principiantes que están aprendiendo a tocar.",
+    "shortDescription": "Guitarra acústica para principiantes",
+    "price": 1300,
+    "category": "Instrumentos musicales",
+    "subcategory": "Guitarras",
+    "brand": "Yamaha",
+    "image": "https://placehold.co/600x400?text=Yamaha+F310",
+    "stock": 10,
+    "rating": 4.7,
+    "tags": [
+      "principiante",
+      "música",
+      "acústica"
+    ],
+    "specifications": {
+      "material": "Madera de abeto",
+      "strings": "6 cuerdas"
+    },
+    "relatedProducts": [
+      31
+    ],
+    "complementaryCategories": [
+      "Accesorios musicales"
+    ],
+    "featured": true,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 31,
+    "name": "Teclado Musical Casio CT-S200",
+    "description": "Teclado musical portátil con 61 teclas, ideal para principiantes que desean aprender piano y teclado.",
+    "shortDescription": "Teclado musical portátil para principiantes",
+    "price": 1600,
+    "category": "Instrumentos musicales",
+    "subcategory": "Teclados musicales",
+    "brand": "Casio",
+    "image": "https://placehold.co/600x400?text=Casio+CT-S200",
+    "stock": 8,
+    "rating": 4.5,
+    "tags": [
+      "principiante",
+      "música",
+      "piano"
+    ],
+    "specifications": {
+      "keys": "61",
+      "voices": "400"
+    },
+    "relatedProducts": [
+      30
+    ],
+    "complementaryCategories": [
+      "Accesorios musicales"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 32,
+    "name": "iPhone 14",
+    "description": "Smartphone de alta gama con excelente cámara, rendimiento fluido y ecosistema Apple.",
+    "shortDescription": "Smartphone de alta gama Apple",
+    "price": 9500,
+    "category": "Teléfonos",
+    "subcategory": "Smartphones",
+    "brand": "Apple",
+    "image": "https://placehold.co/600x400?text=iPhone+14",
+    "stock": 9,
+    "rating": 4.8,
+    "tags": [
+      "fotografía",
+      "productividad",
+      "premium"
+    ],
+    "specifications": {
+      "storage": "128 GB",
+      "camera": "12 MP dual"
+    },
+    "relatedProducts": [
+      33,
+      18
+    ],
+    "complementaryCategories": [
+      "Accesorios móviles",
+      "Audífonos"
+    ],
+    "featured": true,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 33,
+    "name": "Samsung Galaxy A54",
+    "description": "Smartphone de gama media con excelente relación calidad-precio y buena cámara para fotografía diaria.",
+    "shortDescription": "Smartphone de gama media",
+    "price": 4200,
+    "category": "Teléfonos",
+    "subcategory": "Smartphones",
+    "brand": "Samsung",
+    "image": "https://placehold.co/600x400?text=Galaxy+A54",
+    "stock": 15,
+    "rating": 4.5,
+    "tags": [
+      "gama media",
+      "fotografía",
+      "económico"
+    ],
+    "specifications": {
+      "storage": "128 GB",
+      "camera": "50 MP triple"
+    },
+    "relatedProducts": [
+      32,
+      20
+    ],
+    "complementaryCategories": [
+      "Accesorios móviles",
+      "Parlantes"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 34,
+    "name": "Silla Ergonómica de Oficina",
+    "description": "Silla ergonómica con soporte lumbar ajustable, ideal para largas jornadas de trabajo frente a la computadora.",
+    "shortDescription": "Silla ergonómica con soporte lumbar",
+    "price": 1450,
+    "category": "Oficina",
+    "subcategory": "Sillas",
+    "brand": "ErgoLife",
+    "image": "https://placehold.co/600x400?text=Silla+Ergonomica",
+    "stock": 13,
+    "rating": 4.6,
+    "tags": [
+      "oficina",
+      "ergonómico",
+      "trabajo"
+    ],
+    "specifications": {
+      "material": "Malla transpirable",
+      "adjustable": "Altura y reposabrazos"
+    },
+    "relatedProducts": [
+      35,
+      24,
+      11
+    ],
+    "complementaryCategories": [
+      "Escritorios",
+      "Iluminación"
+    ],
+    "featured": true,
+    "active": true,
+    "minimumStock": 5
+  },
+  {
+    "id": 35,
+    "name": "Escritorio Ajustable Eléctrico",
+    "description": "Escritorio con altura ajustable eléctricamente, permite trabajar sentado o de pie para mejorar la postura.",
+    "shortDescription": "Escritorio ajustable sentado/de pie",
+    "price": 2600,
+    "category": "Oficina",
+    "subcategory": "Escritorios",
+    "brand": "ErgoLife",
+    "image": "https://placehold.co/600x400?text=Escritorio+Ajustable",
+    "stock": 6,
+    "rating": 4.5,
+    "tags": [
+      "oficina",
+      "ergonómico",
+      "productividad"
+    ],
+    "specifications": {
+      "heightRange": "70cm - 120cm",
+      "motor": "Eléctrico dual"
+    },
+    "relatedProducts": [
+      34,
+      24,
+      11
+    ],
+    "complementaryCategories": [
+      "Sillas",
+      "Iluminación"
+    ],
+    "featured": false,
+    "active": true,
+    "minimumStock": 5
+  }
+]

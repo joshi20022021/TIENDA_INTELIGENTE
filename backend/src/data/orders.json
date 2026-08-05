@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "customerId": 1,
+    "customerName": "Administrador",
+    "items": [
+      {
+        "productId": 1,
+        "name": "Laptop Dell Inspiron 15",
+        "image": "https://placehold.co/600x400?text=Dell+Inspiron+15",
+        "price": 6500,
+        "quantity": 4
+      }
+    ],
+    "subtotal": 26000,
+    "shipping": 0,
+    "total": 26000,
+    "status": "CANCELLED",
+    "paymentStatus": "PENDING",
+    "createdAt": "2026-07-31T21:55:27.617Z"
+  }
+]

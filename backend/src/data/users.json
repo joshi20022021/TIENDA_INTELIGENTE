@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "name": "Administrador",
+    "email": "admin@tienda.com",
+    "password": "$2b$10$zNfW.fdnVtyHNknF3TVX4Omrv4i8HAfHWq2.dHynZRR9SmXx0aJFm",
+    "role": "ADMIN",
+    "active": true,
+    "createdAt": "2026-07-31T03:24:08.671Z"
+  }
+]

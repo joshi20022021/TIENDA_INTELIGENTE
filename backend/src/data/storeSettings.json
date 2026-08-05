@@ -1,0 +1,19 @@
+{
+  "storeName": "Tienda Inteligente",
+  "tagline": "Tecnologia, hogar y estilo de vida en un solo lugar",
+  "supportEmail": "soporte@tienda.com",
+  "supportPhone": "+502 0000-0000",
+  "address": "Ciudad de Guatemala, Guatemala",
+  "currency": "GTQ",
+  "taxRate": 0,
+  "shippingCost": 25,
+  "freeShippingThreshold": 500,
+  "lowStockThreshold": 3,
+  "orderPrefix": "TI",
+  "allowGuestCheckout": true,
+  "maintenanceMode": false,
+  "featuredProductsEnabled": true,
+  "recommendationsEnabled": true,
+  "updatedAt": null,
+  "updatedBy": null
+}
